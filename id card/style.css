@@ -1,0 +1,308 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e9e9e9;
+    font-family: Arial, sans-serif;
+    padding: 40px 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+/* COMMON COLORS */
+:root {
+    --maroon: #59232a;
+    --gold: #c99c36;
+    --light: #f1f3f1;
+}
+
+/* FIRST ID CARD - TEMPORARY */
+
+.temporary-card {
+    width: 650px;
+    background: var(--light);
+    border: 2px solid #d0d0d0;
+    overflow: hidden;
+    color: #222;
+}
+
+.temp-header {
+    background: var(--maroon);
+    color: white;
+    height: 105px;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 18px;
+}
+
+.logo {
+    color: var(--gold);
+    font-size: 12px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.logo .shield {
+    border: 2px solid var(--gold);
+    border-radius: 5px 5px 15px 15px;
+    padding: 8px 5px;
+    margin-top: 5px;
+}
+
+.college-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+}
+
+.college-heading p {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.college-code {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.temp-address {
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 7px;
+    border-bottom: 1px solid #ccc;
+}
+
+.temp-content {
+    display: flex;
+    padding: 12px 18px;
+    gap: 12px;
+}
+
+.temp-details {
+    flex: 1;
+}
+
+.temp-session {
+    font-size: 17px;
+    margin-bottom: 10px;
+    color: var(--maroon);
+    font-weight: bold;
+}
+
+.temp-session span {
+    color: black;
+    text-decoration: underline;
+    font-size: 22px;
+}
+
+.detail-row {
+    display: flex;
+    align-items: baseline;
+    margin: 12px 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.detail-row .value {
+    border-bottom: 2px dotted #777;
+    flex: 1;
+    padding-left: 5px;
+    font-weight: normal;
+}
+
+.photo-area {
+    width: 150px;
+    text-align: center;
+}
+
+.photo-area h3 {
+    font-size: 16px;
+    color: var(--maroon);
+    margin-bottom: 10px;
+}
+
+.temp-photo {
+    width: 140px;
+    height: 155px;
+    border: 3px solid #555;
+    background: white;
+    object-fit: cover;
+}
+
+.temp-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.validity {
+    font-size: 11px;
+    padding: 0 20px 12px;
+    font-weight: bold;
+}
+
+/* SECOND ID CARD - PERMANENT */
+
+.permanent-card {
+    width: 290px;
+    min-height: 500px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 22px 18px;
+    text-align: center;
+    border: 1px solid #ddd;
+    color: #171717;
+}
+
+.permanent-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: var(--maroon);
+}
+
+.permanent-logo {
+    width: 48px;
+    height: 65px;
+    background: var(--maroon);
+    color: var(--gold);
+    border: 2px solid var(--gold);
+    clip-path: polygon(0 0, 100% 0, 100% 75%, 50% 100%, 0 75%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.permanent-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    letter-spacing: 1px;
+}
+
+.permanent-heading p {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.established {
+    font-size: 11px;
+    font-weight: bold;
+    margin: 5px 0 8px;
+}
+
+.student-photo {
+    width: 150px;
+    height: 175px;
+    object-fit: cover;
+    border: 3px solid #333;
+    background: #8d1d2b;
+}
+
+.student-name {
+    font-size: 21px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.course {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 6px 0;
+    border-bottom: 5px solid #222;
+    padding-bottom: 9px;
+}
+
+.student-details {
+    text-align: left;
+    margin-top: 12px;
+}
+
+.info {
+    display: flex;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 9px 0;
+}
+
+.info .key {
+    width: 115px;
+}
+
+.info .value {
+    flex: 1;
+}
+
+.barcode {
+    height: 30px;
+    width: 190px;
+    margin: 20px auto 8px;
+    background: repeating-linear-gradient(
+        90deg,
+        #111 0px,
+        #111 2px,
+        white 2px,
+        white 4px,
+        #111 4px,
+        #111 7px,
+        white 7px,
+        white 9px
+    );
+}
+
+.registrar {
+    text-align: right;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 700px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .temporary-card {
+        width: 100%;
+    }
+
+    .temp-header {
+        height: auto;
+    }
+
+    .college-heading h1 {
+        font-size: 23px;
+    }
+
+    .temp-content {
+        padding: 10px;
+    }
+
+    .photo-area {
+        width: 115px;
+    }
+
+    .temp-photo {
+        width: 105px;
+        height: 125px;
+    }
+}
