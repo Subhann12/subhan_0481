@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.container {
+    border: 2px solid gray;
+    padding: 10px;
+    height: 100px;
+}
+
+/* Block property */
+.header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Inline property */
+.header span {
+    display: inline;
+    color: red;
+}
+
+/* Inline-block property */
+.menu a {
+    display: inline-block;
+    background-color: lightblue;
+    padding: 5px;
+    margin: 5px;
+    text-decoration: none;
+    color: black;
+}
+
+/* Float property */
+.menu2 a {
+    float: left;
+    background-color: lightgreen;
+    padding: 5px;
+    margin: 5px;
+    text-decoration: none;
+    color: black;
+}
+
+/* Clear property */
+.clear {
+    clear: both;
+}
+            
